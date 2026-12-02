@@ -4,14 +4,14 @@
     "message": 29,
     "photo": 29,
     "date": 16,
-    "signal": 16,
+    "signal": 17,
     "distance": 17
   },
   "cta_post_counts": {
-    "none": 107
+    "none": 108
   },
-  "total_posts": 107,
+  "total_posts": 108,
   "current_phase": "explore",
   "week_number": 1,
-  "last_updated": "2026-12-01T14:56:14.944789"
+  "last_updated": "2026-12-02T09:32:32.143667"
 }
