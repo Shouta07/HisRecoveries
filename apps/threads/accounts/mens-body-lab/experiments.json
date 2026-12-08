@@ -1,17 +1,17 @@
 {
   "_note": "旧事業(His Recoveries: gift/mother/urgent/areas/biz/b2b/fan)の記録121本をリセットした。均等配分と探索フェーズの判定がこの数字を見るので、前の事業の投稿数が残っていると、いまの5場面の配分が最初から歪む。",
   "hypothesis_post_counts": {
-    "message": 31,
+    "message": 32,
     "photo": 32,
     "date": 18,
     "signal": 18,
     "distance": 18
   },
   "cta_post_counts": {
-    "none": 117
+    "none": 118
   },
-  "total_posts": 117,
+  "total_posts": 118,
   "current_phase": "explore",
   "week_number": 1,
-  "last_updated": "2026-12-07T06:55:07.102547"
+  "last_updated": "2026-12-08T00:50:47.773893"
 }
