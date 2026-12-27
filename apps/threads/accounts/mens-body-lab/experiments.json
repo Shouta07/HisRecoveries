@@ -5,13 +5,13 @@
     "photo": 42,
     "date": 25,
     "signal": 24,
-    "distance": 24
+    "distance": 25
   },
   "cta_post_counts": {
-    "none": 157
+    "none": 158
   },
-  "total_posts": 157,
+  "total_posts": 158,
   "current_phase": "explore",
   "week_number": 1,
-  "last_updated": "2026-12-27T04:50:18.722469"
+  "last_updated": "2026-12-27T17:31:33.129972"
 }
